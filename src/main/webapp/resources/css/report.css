@@ -1,0 +1,39 @@
+@charset "UTF-8";
+/* report.jsp 전용 스타일 */
+.section-header { margin-top: 28px; margin-bottom: 16px; }
+.pill {
+    display: inline-block; padding: 4px 12px; border-radius: 9999px;
+    background: #eef2ff; font-weight: bold; font-size: 14px; color: #4338ca;
+}
+.filter-group { display: flex; gap: 8px; align-items: center; margin-bottom: 20px; }
+.btn, .btn-primary { padding: 8px 12px; border-radius: 6px; text-decoration: none; }
+
+table {
+    border-collapse: separate; width: 100%; border-spacing: 0;
+    margin-top: 16px; border-radius: 8px; overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+th, td { padding: 16px; border-bottom: 1px solid #e5e7eb; text-align: left; vertical-align: top; }
+th { background: #f3f4f6; font-weight: 600; color: #4b5563; white-space: nowrap; }
+tr:last-child td { border-bottom: none; }
+
+.item-card {
+    padding: 16px; margin-bottom: 16px; background: #fff; border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+.card-header {
+    display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 1px dashed #e5e7eb; padding-bottom: 8px; margin-bottom: 8px;
+}
+.rule-info { font-size: 14px; color: #6b7280; }
+.rule-title { font-weight: bold; font-size: 18px; margin-bottom: 4px; }
+.rule-id { font-family: ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace; }
+
+.code-diff {
+    background: #1f2937; color: #f9fafb; padding: 10px; border-radius: 6px;
+    font-family: ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;
+    overflow-x: auto; white-space: pre-wrap; margin-top: 8px;
+}
+.diff-line-removed { color: #fca5a5; }
+.diff-line-added { color: #a3e635; }
+.diff-title { font-weight: bold; color: #fff; margin-bottom: 4px; }

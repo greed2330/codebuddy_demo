@@ -1,0 +1,10 @@
+rules:
+  JSP_001: true
+  JDBC_001: true
+  MB_001: true
+  LAY_001: true
+  MVC_001: true
+  MVC_002: true
+advice:
+  ADV_TRYCATCH: true
+  ADV_LOGGER: true
